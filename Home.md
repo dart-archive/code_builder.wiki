@@ -3,4 +3,4 @@ The [`code_builder`][code_builder] package helps generate valid [Dart][] source 
 [code_builder]: pub.dartlang.org/packages/code_builder
 [Dart]: https://www.dartlang.org/
 [docs]: https://www.dartdocs.org/documentation/code_builder/latest
-[getting started]: TBD
+[getting started]: Getting-Started
